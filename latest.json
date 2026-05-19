@@ -1,14 +1,14 @@
 {
-  "version": "0.20.0",
-  "notes": "Release v0.20.0",
-  "pub_date": "2026-05-18T22:43:07Z",
+  "version": "1.0.0",
+  "notes": "Release v1.0.0",
+  "pub_date": "2026-05-19T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LuisPovedaCano/wdv_releases/releases/download/v0.20.0/werejo_deck_validator_0.20.0_x64-setup.exe",
+      "url": "https://github.com/LuisPovedaCano/wdv_releases/releases/download/v1.0.0/werejo_deck_validator_1.0.0_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRODJBejBESFJyd3NQWGV4Y2tRcWRiUDhDL1Y4cXVKMFczNWhXc2t3QmExV1VPWERldkFLRjArdmJxWDYxSUZLMWpRT3ltQTM0VVVTb2ZwdWVQZS9hVTkwNGdPWU53TmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc5MTM2NzY3CWZpbGU6d2VyZWpvX2RlY2tfdmFsaWRhdG9yXzAuMjAuMF94NjQtc2V0dXAuZXhlCi9KVzVReE13WlljMCszYUx6WjJJZmkrVmRqekpGSGN0Vm5KNXFyRVlCY0doL3dkSytlSFd3OHg3dzVkalhWK0taRWQ3MlRkalRJNEQ0eWJQOUR4NERBPT0K"
     },
     "linux-x86_64": {
-      "url": "https://github.com/LuisPovedaCano/wdv_releases/releases/download/v0.20.0/werejo_deck_validator_0.20.0_amd64.AppImage",
+      "url": "https://github.com/LuisPovedaCano/wdv_releases/releases/download/v1.0.0/werejo_deck_validator_1.0.0_amd64.AppImage",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRODJBejBESFJyd21MeEV4TDVXY0Fxa2YxVGxlMGFYazNNbEdhNU5haHdSdHhBOS9kWkJ1Q2xkNk9NWGl3VHBaaWROM1l1OWo0cGh2RTN6T25IVkp1OS9zRm9YS3BrRWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc5MTM2NzYwCWZpbGU6d2VyZWpvX2RlY2tfdmFsaWRhdG9yXzAuMjAuMF9hbWQ2NC5BcHBJbWFnZQpCa0hMbGJ4eHk4OHZXR240bUpGbDl0Q09OM3dLeXVOT2ZIOTZCaEJ5YWpvUDBEVVhkVVEwdWhZaEpwTWxnQUM0OWp0T2p5NHJXS2FScW5idnYwbDRDQT09Cg=="
     }
   }
